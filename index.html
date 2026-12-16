@@ -266,6 +266,10 @@ section{padding-top:34px}
     }
     r.addEventListener('input',seek);
     r.addEventListener('change',seek);
+    function reset(){ try{ v.currentTime=0; }catch(e){} r.value=0; r.style.setProperty('--p','0%'); }
+    v.addEventListener('loadedmetadata',reset);
+    if(v.readyState>=1) reset();
+    window.addEventListener('pageshow',reset);
   });
 
   var RATES={gypsum:[200,550]};
