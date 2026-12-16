@@ -86,6 +86,8 @@ section{margin-top:30px}
 .contact h2{font-size:19px;font-weight:800}
 .contact p{font-size:13.5px;opacity:.8;margin-top:4px}
 .contact .row{display:grid;gap:9px;margin-top:14px}
+.contact .area{margin-top:10px;font-size:13px;opacity:.75}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
 .contact .btn{justify-content:center}
 .contact .btn.ghost{background:rgba(255,255,255,.08);border-color:rgba(244,236,218,.25);color:#F4ECDA}
 .foot{text-align:center;color:var(--muted);font-size:11.5px;margin:22px 0 10px}
@@ -177,9 +179,10 @@ section{margin-top:30px}
     <div class="contact">
       <h2>تواصل معانا</h2>
       <p>أي سؤال عن شغل أو مقايسة — كلمنا على واتساب أو اتصل بينا مباشرة.</p>
+      <p class="area">بنها · شبين القناطر · القليوبية</p>
       <div class="row">
         <a class="btn wa" href="https://wa.me/201027900165" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.2 0 1.3.9 2.5 1 2.7.2.2 1.7 2.7 4.2 3.7 2 .8 2.5.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.1-.4-.2z"/></svg><span>واتساب</span></a>
-        <a class="btn ghost" href="tel:+201027900165">اتصال — 0102 790 0165</a>
+        <a class="btn ghost" href="tel:+201027900165">اتصال — <bdi dir="ltr" class="num">0102 790 0165</bdi></a>
       </div>
     </div>
   </section>
