@@ -185,6 +185,8 @@ section{padding-top:34px}
   var lb=document.getElementById('lb'), v=document.getElementById('lbv');
   document.querySelectorAll('.card[data-video]').forEach(function(c){
     c.addEventListener('click',function(){
+      var im=c.querySelector('img');
+      if(im){v.setAttribute('poster',im.getAttribute('src'));}else{v.removeAttribute('poster');}
       v.src=c.getAttribute('data-video'); lb.classList.add('on');
       document.body.style.overflow='hidden'; v.play().catch(function(){});
     });
